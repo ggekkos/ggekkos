@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-11-29.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-11-30.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-11-29.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-11-30.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-11-29.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-11-29.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-11-29.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-11-30.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-11-30.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-11-30.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Nov 29, 2026 ✦
-  本のページをめくる魔法 · Spell to Turn Book Pages
+  ✦ SPELL OF THE DAY · Nov 30, 2026 ✦
+  パンをふっくら焼く魔法 · Spell to Bake Fluffy Bread
 
-+ effect:              pages turn on their own while you read
-+ use in battle:       none
-+ use for happiness:   reading with the blanket up to your nose
-- side effects:        sometimes skips to the ending
++ effect:              bread comes out soft and golden every time
++ use in battle:       feeding the party counts, right?
++ use for happiness:   warm bread, happy party
+- side effects:        the whole inn smells like a bakery
 
   cast before starting a new repository ✿
 ```
