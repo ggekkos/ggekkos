@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- BANNER:START -->
-<img src="assets/generated/banner-spring.svg" width="100%" alt="ggekkos · mage's grimoire"/>
+<img src="assets/generated/banner-summer.svg" width="100%" alt="ggekkos · mage's grimoire"/>
 <!-- BANNER:END -->
 
 <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&weight=600&size=20&pause=1500&color=5B66C2&center=true&vCenter=true&width=680&lines=%E2%9C%A6+collecting+useless+spells+for+over+a+thousand+years;%E2%9C%BF+a+spell+to+make+a+field+of+flowers+bloom;%F0%9F%93%96+is+this+a+mimic%3F+...let+me+check%2C+just+in+case;%F0%9F%8C%99+%E6%97%85%E3%81%AF%E3%81%BE%E3%81%A0%E7%B6%9A%E3%81%8F+%E2%80%94+the+journey+continues" alt="collecting useless spells for over a thousand years"/>
@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-11-30.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-12-01.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-11-30.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-12-01.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-11-30.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-11-30.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-11-30.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-01.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-01.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-01.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Nov 30, 2026 ✦
-  パンをふっくら焼く魔法 · Spell to Bake Fluffy Bread
+  ✦ SPELL OF THE DAY · Dec 01, 2026 ✦
+  星座を少し明るくする魔法 · Spell to Brighten Constellations
 
-+ effect:              bread comes out soft and golden every time
-+ use in battle:       feeding the party counts, right?
-+ use for happiness:   warm bread, happy party
-- side effects:        the whole inn smells like a bakery
++ effect:              makes star patterns easier to see
++ use in battle:       navigation at night
++ use for happiness:   stargazing with friends
+- side effects:        astronomers get very confused
 
   cast before starting a new repository ✿
 ```
