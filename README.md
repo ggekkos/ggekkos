@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-12-02.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-12-03.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-12-02.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-12-03.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-02.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-02.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-02.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-03.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-03.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-03.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Dec 02, 2026 ✦
-  魚がよく釣れる魔法 · Spell to Catch More Fish
+  ✦ SPELL OF THE DAY · Dec 03, 2026 ✦
+  古い手紙を読める魔法 · Spell to Read Faded Letters
 
-+ effect:              fish become curious about your line
++ effect:              restores old, faded handwriting
 + use in battle:       none
-+ use for happiness:   dinner is solved
-- side effects:        the fish start a union
++ use for happiness:   old memories come back
+- side effects:        you read things you shouldn't have
 
   cast before starting a new repository ✿
 ```
