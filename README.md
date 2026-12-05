@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-12-04.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-12-05.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-12-04.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-12-05.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-04.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-04.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-04.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-05.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-05.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-05.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Dec 04, 2026 ✦
-  毛布をふかふかにする魔法 · Spell to Make Blankets Fluffy
+  ✦ SPELL OF THE DAY · Dec 05, 2026 ✦
+  小さな虹を出す魔法 · Spell to Make a Tiny Rainbow
 
-+ effect:              any blanket becomes soft as a cloud
++ effect:              a palm-sized rainbow appears
 + use in battle:       none
-+ use for happiness:   dangerously high
-- side effects:        impossible to wake up (already a problem)
++ use for happiness:   instant smile
+- side effects:        no pot of gold included
 
   cast before starting a new repository ✿
 ```
