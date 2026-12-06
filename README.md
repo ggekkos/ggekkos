@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-12-05.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-12-06.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-12-05.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-12-06.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-05.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-05.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-05.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-06.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-06.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-06.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Dec 05, 2026 ✦
-  小さな虹を出す魔法 · Spell to Make a Tiny Rainbow
+  ✦ SPELL OF THE DAY · Dec 06, 2026 ✦
+  迷子の猫を呼ぶ魔法 · Spell to Call Lost Cats
 
-+ effect:              a palm-sized rainbow appears
++ effect:              lost cats find their way home
 + use in battle:       none
-+ use for happiness:   instant smile
-- side effects:        no pot of gold included
++ use for happiness:   happy tears guaranteed
+- side effects:        every cat in town shows up
 
   cast before starting a new repository ✿
 ```
