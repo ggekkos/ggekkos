@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-12-07.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-12-08.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-12-07.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-12-08.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-07.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-07.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-07.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-08.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-08.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-08.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Dec 07, 2026 ✦
-  草笛を上手に鳴らす魔法 · Spell to Play a Grass Whistle
+  ✦ SPELL OF THE DAY · Dec 08, 2026 ✦
+  果物を食べ頃にする魔法 · Spell to Ripen Fruit Perfectly
 
-+ effect:              any blade of grass becomes a flute
-+ use in battle:       distracts a monster for one second
-+ use for happiness:   very nostalgic
-- side effects:        nearby cows answer back
++ effect:              fruit becomes perfectly ripe
++ use in battle:       none
++ use for happiness:   peaches at their very best
+- side effects:        overuse turns everything into jam
 
   cast before starting a new repository ✿
 ```
