@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-12-10.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-12-11.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-12-10.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-12-11.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-10.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-10.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-10.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-11.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-11.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-11.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Dec 10, 2026 ✦
-  割れないシャボン玉の魔法 · Spell to Make Unpoppable Bubbles
+  ✦ SPELL OF THE DAY · Dec 11, 2026 ✦
+  料理の焦げを消す魔法 · Spell to Unburn Food
 
-+ effect:              soap bubbles last for a whole hour
++ effect:              burnt edges vanish from any dish
 + use in battle:       none
-+ use for happiness:   children follow you everywhere
-- side effects:        the bubbles follow you too
++ use for happiness:   the cook keeps their dignity
+- side effects:        does not fix bad recipes
 
   cast before starting a new repository ✿
 ```
