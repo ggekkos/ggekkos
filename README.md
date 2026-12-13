@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-12-12.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-12-13.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-12-12.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-12-13.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-12.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-12.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-12.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-13.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-13.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-13.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Dec 12, 2026 ✦
-  足音を消す魔法 · Spell to Silence Footsteps
+  ✦ SPELL OF THE DAY · Dec 13, 2026 ✦
+  蝋燭を長持ちさせる魔法 · Spell to Make Candles Last Longer
 
-+ effect:              walking makes no sound at all
-+ use in battle:       finally, something useful!
-+ use for happiness:   midnight trips to the kitchen
-- side effects:        you keep startling your friends
++ effect:              a single candle burns all night
++ use in battle:       none
++ use for happiness:   reading grimoires until dawn
+- side effects:        see: weakness, waking up early
 
   cast before starting a new repository ✿
 ```
