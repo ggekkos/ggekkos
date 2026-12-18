@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-12-17.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-12-18.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-12-17.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-12-18.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-17.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-17.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-17.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-18.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-18.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-18.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Dec 17, 2026 ✦
-  落ち葉を集める魔法 · Spell to Gather Fallen Leaves
+  ✦ SPELL OF THE DAY · Dec 18, 2026 ✦
+  ミミックを見分ける魔法 · Spell to Detect Mimics
 
-+ effect:              leaves sweep themselves into a pile
-+ use in battle:       none
-+ use for happiness:   the perfect pile to jump in
-- side effects:        the wind takes it personally
++ effect:              tells if a chest is a mimic, 99% accuracy
++ use in battle:       life-saving, honestly
++ use for happiness:   immense
+- side effects:        the other 1% is always the chest you open
 
   cast before starting a new repository ✿
 ```
