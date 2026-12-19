@@ -31,7 +31,7 @@
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
 <!-- GARDEN:START -->
-<img src="assets/generated/garden-2026-12-18.svg" width="100%" alt="flower field of contributions"/>
+<img src="assets/generated/garden-2026-12-19.svg" width="100%" alt="flower field of contributions"/>
 
 <img src="assets/divider-frieren.svg" width="100%" alt=""/>
 
@@ -62,11 +62,11 @@
 
 <div align="center">
 
-<img src="assets/generated/stats-2026-12-18.svg" width="100%" alt="mage's stats"/>
+<img src="assets/generated/stats-2026-12-19.svg" width="100%" alt="mage's stats"/>
 
-<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-18.svg" width="49%" alt="AIGenerator"/></a>
-<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-18.svg" width="49%" alt="espiadinha-releases"/></a>
-<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-18.svg" width="49%" alt="pdf_reader"/></a>
+<a href="https://github.com/ggekkos/AIGenerator"><img src="assets/generated/repo-AIGenerator-2026-12-19.svg" width="49%" alt="AIGenerator"/></a>
+<a href="https://github.com/ggekkos/espiadinha-releases"><img src="assets/generated/repo-espiadinha-releases-2026-12-19.svg" width="49%" alt="espiadinha-releases"/></a>
+<a href="https://github.com/ggekkos/pdf_reader"><img src="assets/generated/repo-pdf_reader-2026-12-19.svg" width="49%" alt="pdf_reader"/></a>
 
 </div>
 
@@ -78,13 +78,13 @@
 
 <!-- SPELL:START -->
 ```diff
-  ✦ SPELL OF THE DAY · Dec 18, 2026 ✦
-  ミミックを見分ける魔法 · Spell to Detect Mimics
+  ✦ SPELL OF THE DAY · Dec 19, 2026 ✦
+  時間を忘れる魔法 · Spell to Lose Track of Time
 
-+ effect:              tells if a chest is a mimic, 99% accuracy
-+ use in battle:       life-saving, honestly
-+ use for happiness:   immense
-- side effects:        the other 1% is always the chest you open
++ effect:              an afternoon with friends feels like a moment
++ use in battle:       none
++ use for happiness:   the most precious kind
+- side effects:        suddenly, it's been eighty years
 
   cast before starting a new repository ✿
 ```
